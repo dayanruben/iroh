@@ -37,7 +37,7 @@ iroh-relay = { version = "1.4.2", path = "../iroh-relay", default-features = fal
 n0-future = "0.3"
 n0-error = "1.0.0"
 n0-watcher = "1.0.0"
-netwatch = "0.20.2"
+netwatch = "0.20.3"
 papaya = { version = "0.2.3", default-features = false }
 pin-project = "1"
 portable-atomic = "1"
@@ -140,7 +140,7 @@ wasm-bindgen-test = "0.3.62"
 # patchbay netsim test dependencies (linux only)
 [target.'cfg(target_os = "linux")'.dev-dependencies]
 ctor = "1.0"
-patchbay = { version = "0.7", features = ["iroh-metrics"] }
+patchbay = { version = "0.8", features = ["iroh-metrics"] }
 testdir = "0.10"
 
 [build-dependencies]
